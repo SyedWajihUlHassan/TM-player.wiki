@@ -1,0 +1,1 @@
+we can use a better player plugin to play videos but for the best scenario we should go for a custom player
